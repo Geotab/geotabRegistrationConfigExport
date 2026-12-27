@@ -3,10 +3,11 @@
   "version": "0.0.1",
   "description": "Tool for exporting default registration config in JSON file",
   "engines": {
-    "node": "^24.22.1"
+    "node": ">=20"
   },
   "scripts": {
-    "startServer": "node ../../../start.js",
+    "startServer": "npx --yes serve ..",
+    "typecheck": "tsc --noEmit",
     "build": "esbuild sources/addin.ts --bundle --platform=browser --outfile=../addin.js",
     "watch": "esbuild sources/addin.ts --bundle --platform=browser --outfile=../addin.js --watch",
     "start": "npm run startServer & npm run watch"
